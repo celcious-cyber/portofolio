@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Eid Mubarak",
+    "category": "Poster",
+    "img": "assets/img/designs/poster-ai.jpg"
+  },
+  {
+    "title": "Seminar",
+    "category": "Poster",
+    "img": "assets/img/designs/seminar.jpg"
+  },
+  {
+    "title": "Congratulation Card",
+    "category": "Congratulation",
+    "img": "assets/img/designs/congratulation.jpg"
+  },
+  {
+    "title": "Micro World",
+    "category": "Microworld",
+    "img": "assets/img/designs/kanawa-island.jpg"
+  },
+  {
+    "title": "Eid Al-Adha",
+    "category": "Poster",
+    "img": "assets/img/designs/idul-adha.jpg"
+  },
+  {
+    "title": "Qurban",
+    "category": "Poster",
+    "img": "assets/img/designs/qurban.jpg"
+  },
+  {
+    "title": "Qurban Quotes",
+    "category": "Poster",
+    "img": "assets/img/designs/qurban2.jpg"
+  },
+  {
+    "title": "Sumpah Pemuda",
+    "category": "Celebration",
+    "img": "assets/img/designs/sumpah-pemuda.jpg"
+  }
+]
